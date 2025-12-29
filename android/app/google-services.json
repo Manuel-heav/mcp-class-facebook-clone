@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "950130842332",
+    "project_id": "mcp-first-project-50fc0",
+    "storage_bucket": "mcp-first-project-50fc0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:950130842332:android:9d3d653c1dd47a7eedb219",
+        "android_client_info": {
+          "package_name": "com.example.facebook_clone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBI_0KMKtT0RWPEOXFbOS8b0OwgHC0fks"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
